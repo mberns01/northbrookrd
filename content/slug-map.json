@@ -1,0 +1,19 @@
+{
+  "/": "/ny/westchester/heat-pumps",
+  "/heat-pump-installation": "/ny/westchester/heat-pumps/installation",
+  "/ductless-mini-split": "/ny/westchester/heat-pumps/ductless-mini-splits",
+  "/oil-to-heat-pump": "/ny/westchester/heat-pumps/oil-to-heat-pump",
+  "/con-ed-heat-pump-rebate": "/ny/westchester/heat-pumps/con-ed-rebates",
+  "/nyseg-heat-pump-rebate": "/ny/westchester/heat-pumps/nyseg-rebates",
+  "/heat-pump-cost": "/ny/westchester/heat-pumps/cost",
+  "/heat-pump-water-heater": "/ny/westchester/heat-pumps/water-heaters",
+  "/insulation-air-sealing": "/ny/westchester/insulation",
+  "/towns/larchmont": "/ny/westchester/heat-pumps/larchmont",
+  "/towns/mamaroneck": "/ny/westchester/heat-pumps/mamaroneck",
+  "/towns/rye": "/ny/westchester/heat-pumps/rye",
+  "/towns/scarsdale": "/ny/westchester/heat-pumps/scarsdale",
+  "/towns/new-rochelle": "/ny/westchester/heat-pumps/new-rochelle",
+  "/towns/white-plains": "/ny/westchester/heat-pumps/white-plains",
+  "/get-matched": "/get-matched",
+  "/rebate-calculator": "/rebate-calculator"
+}
