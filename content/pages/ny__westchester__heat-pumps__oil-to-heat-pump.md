@@ -57,7 +57,7 @@ Your radiators can stay where they are, or you can have them removed later to fr
 
 Once the boiler is out, the tank has to be removed or abandoned in place under your town's rules, whether it sits in the basement or is buried in the yard. The Village of Mamaroneck, for example, posts its [oil tank removal and abandonment regulations](https://www.villageofmamaroneckny.gov/310/Building-Department).
 
-Before you sign, ask your installer whether tank work is in the quote or handled by a separate company, and who pulls the permits.
+Before you sign, ask your installer whether tank work is in the quote or handled by a separate company. Also ask: "Who pulls the permit?" The answer should be "we do."
 
 
 ![An empty corner of an older stone-walled basement where an oil tank used to stand.](https://files.zite.com/orgid-47417/base-9025c531a35f9336/fieldid-f6BiCvLW4Hq/6svAFmPKdoLF9Yozk37LpY/ai-generated-1797083582168.png "Once the tank is gone, that corner of the basement is yours again. (Illustration)")
