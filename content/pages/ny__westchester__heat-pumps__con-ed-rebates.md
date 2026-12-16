@@ -99,7 +99,7 @@ You don't apply on your own. Your installer has to be an enrolled Clean Heat par
 A single-family home that removes or disables its old heating system can qualify for $7,000, or $10,000 at the Weatherized Tier. Keeping the old system as backup can qualify for $2,500.
 
 **How do I know if my home is in a disadvantaged community (DAC)?**
-Look up your address on [New York's DAC map](https://data.ny.gov/d/2e6c-s6fp). Status goes by census tract, so homes in the same town can differ.
+Look up your address on New York's DAC map at data.ny.gov. Status goes by census tract, so homes in the same town can differ.
 
 **What is the Con Ed Weatherized Tier?**
 It's a higher Clean Heat rebate, started September 1, 2026, for homes whose energy assessment shows they hold heat well. For a single-family home that removes its old system, it raises the Con Ed rebate from $7,000 to $10,000.

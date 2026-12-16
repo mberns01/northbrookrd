@@ -100,7 +100,7 @@ Get at least two quotes, and ask each installer the same questions. [Tell us abo
 - Is the model on the NEEP cold-climate list?
 - Does my electrical panel have room?
 
-Also ask who pulls the permits. Our town pages link to each permit office: [Larchmont](/towns/larchmont), [Mamaroneck](/towns/mamaroneck), [Rye](/towns/rye), [Scarsdale](/towns/scarsdale), [New Rochelle](/towns/new-rochelle), [White Plains](/towns/white-plains).
+Also ask each installer: "Who pulls the permit?" The answer should be "we do." Our town pages link to each permit office: [Larchmont](/towns/larchmont), [Mamaroneck](/towns/mamaroneck), [Rye](/towns/rye), [Scarsdale](/towns/scarsdale), [New Rochelle](/towns/new-rochelle), [White Plains](/towns/white-plains).
 
 For more detail, see our guides to [installation](/heat-pump-installation), [water heaters](/heat-pump-water-heater), [Con Ed rebates](/con-ed-heat-pump-rebate), [NYSEG rebates](/nyseg-heat-pump-rebate) and [costs](/heat-pump-cost).
 

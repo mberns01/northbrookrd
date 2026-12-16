@@ -77,7 +77,7 @@ The most common indoor unit is a slim box mounted high on a wall. There are also
 
 Outdoors, the unit needs clearance from snow and runoff. That matters near the Mamaroneck and Sheldrake Rivers, which have a long flood history ([U.S. Army Corps of Engineers](https://www.nan.usace.army.mil/Missions/Civil-Works/Projects-in-New-York/Mamaroneck-Sheldrake-Rivers/)).
 
-You may also need a permit. In Larchmont, the village lists installing an outdoor air-conditioning or heat pump unit as permit work ([Larchmont Building FAQ](https://larchmontny.gov/departments/building/faqs.php)), so check with your own building department before work starts.
+You may also need a permit. The Village of Larchmont requires one to install an outdoor air-conditioning or heat pump unit ([Larchmont Building FAQ](https://larchmontny.gov/departments/building/faqs.php)), so check with your own building department before work starts.
 
 ## When is ductless the wrong choice?
 
