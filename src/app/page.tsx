@@ -20,8 +20,8 @@ export default function Home() {
               licensed, vetted installer for free.
             </p>
             <div className="hero-actions">
-              <Link className="button" href="/ny/westchester/heat-pumps">Read the Westchester guide</Link>
-              <Link className="button button-quiet" href="/get-matched">Get matched with an installer</Link>
+              <Link className="text-link" href="/ny/westchester/heat-pumps">Start with the Westchester guide</Link>
+              <span className="hero-aside">Already know what you want? <Link href="/get-matched">Get matched with an installer</Link>.</span>
             </div>
           </div>
         </div>

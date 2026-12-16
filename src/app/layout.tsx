@@ -22,8 +22,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap header-row">
             <StreetSign />
             <nav aria-label="Main">
-              <Link href="/ny/westchester/heat-pumps">Westchester guides</Link>
-              <Link href="/get-matched" className="nav-cta">Get matched</Link>
+              <Link href="/ny/westchester/heat-pumps">Guides</Link>
+              <Link href="/about">About</Link>
             </nav>
           </div>
         </header>
