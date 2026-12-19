@@ -4,11 +4,11 @@ path: "/ny/westchester/heat-pumps/new-rochelle"
 pageType: "Town"
 title: "Heat Pump in New Rochelle, NY: Rebates, the DAC Check and Income Help"
 metaTitle: "Heat Pump New Rochelle NY: Rebates and DAC Check"
-metaDescription: "See what Con Edison (Con Ed) pays toward a heat pump in New Rochelle, NY, how to check if your address gets a bigger rebate and where income help fits."
+metaDescription: "See what Con Edison (Con Ed) pays toward a heat pump in New Rochelle, NY, how to check if your address gets a bigger rebate and what income help exists."
 ---
 If you install a heat pump in New Rochelle, NY and remove your old heating system, you can qualify for a $7,000 rebate from Con Edison (Con Ed). If your home is in a neighborhood the state has flagged as lower-income or heavily polluted, you can qualify for $8,000.
 
-The state calls these neighborhoods disadvantaged communities (DACs), and 11 of New Rochelle's 16 census tracts (small areas the Census Bureau draws) are on the list. Check your address on the [state DAC map](https://data.ny.gov/d/2e6c-s6fp) before you get quotes.
+The state calls these neighborhoods disadvantaged communities (DACs). Of New Rochelle's 16 census tracts (small areas the Census Bureau draws), 11 are on the list. Check your address on the [state DAC map](https://data.ny.gov/d/2e6c-s6fp) before you get quotes.
 
 > **Quick facts**
 > - Con Ed electric customers with a single-family home who remove their old system can qualify for a $7,000 rebate, or $10,000 for a well-insulated home.
@@ -22,7 +22,7 @@ The state calls these neighborhoods disadvantaged communities (DACs), and 11 of 
 
 It depends on whether your home is in a DAC and what you do with your old system. The amounts come from Clean Heat, New York's heat pump rebate program, which Con Ed runs and pays out here ([Con Ed](https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/save-on-a-central-air-source-heat-pump)).
 
-The higher "well-insulated" amounts are what Clean Heat calls the Weatherized Tier. To get them, an energy assessment has to show your house needs little heat for its size.
+The higher "well-insulated" amounts are what Clean Heat calls the Weatherized Tier. To get them, a home energy assessment has to show your house needs little heat for its size.
 
 About 58% of New Rochelle homes heat with gas, and about 23% use oil ([Census Bureau](https://data.census.gov/table/ACSDT5Y2023.B25040?g=160XX00US3650617)). Either way, removing the old system pays the most. If you keep it as backup, you'll need integrated controls, which run the heat pump first and turn on the old system only when it's needed.
 
@@ -48,16 +48,29 @@ You may qualify if your household income is under 80% of the area or state media
 
 It's a city program that helps residents get heat pumps, geothermal systems (heat pumps that draw heat from the ground) and heat pump water heaters. It also connects them with free or low-cost home energy assessments. The city says over 100 homeowners have taken part ([City of New Rochelle](https://www.newrochelleny.gov/1383/Adopt-Clean-Energy)).
 
-New Rochelle also has a sustainability plan called [GreeNR](https://newrochelleny.gov/DocumentCenter/View/2054/GreeNR?bidId=), and in September 2026 it became a Silver Climate Smart Community ([City of New Rochelle](https://newrochelleny.gov/m/newsflash/home/detail/4099)).
+New Rochelle also has a sustainability plan called [GreeNR](https://newrochelleny.gov/DocumentCenter/View/2054/GreeNR?bidId=). In September 2026, the city became a Silver Climate Smart Community ([City of New Rochelle](https://newrochelleny.gov/m/newsflash/home/detail/4099)).
+
+Climate Smart Communities is a New York State program, run by the state's environmental agency, that certifies cities and towns for taking local climate action. Silver is the highest level the state has awarded so far ([NYS Department of Environmental Conservation](https://dec.ny.gov/news/press-releases/2026/9/during-climate-week-dec-announces-29-certified-climate-smart-communities-demonstrating-leadership-in-local-climate-action-and-emissions-reduction)).
 
 
 ![An older gas boiler in the corner of an unfinished basement.](https://files.zite.com/orgid-47417/base-9025c531a35f9336/fieldid-f6BiCvLW4Hq/jS2gGTrEUmwfV7v7uhGe39/ai-generated-1797249253792.png "Most New Rochelle homes heat with gas, and removing the old boiler or furnace is what earns the biggest rebate. (Illustration)")
 
 ## Do I need a permit for a heat pump in New Rochelle?
 
-Check with the city's [Building Department](https://www.newrochelleny.gov/237/Building-Permits) before work starts. Then ask your installer: "Who pulls the permit?" The answer should be "we do." If you don't have an installer yet, [tell us about your home](/get-matched) and we'll match you with one.
+Yes. New Rochelle requires a city building permit for a heat pump installation, because the work changes your home's heating and electrical systems ([New Rochelle City Code, chapter 111](https://ecode360.com/6733776)). Your installer should pull the permit (apply for it for you), and the city inspects the work before it signs off.
 
-The typical New Rochelle home was built around 1954 ([Census Bureau](https://data.census.gov/table/ACSDT5Y2023.B25035?g=160XX00US3650617)). In a house that age, ask whether your electrical panel has room before you sign.
+You can find permit forms and contacts on the city's [Building Department](https://www.newrochelleny.gov/237/Building-Permits) page. When you get quotes, ask each installer: "Who pulls the permit?" The answer should be "we do."
+
+If you don't have an installer yet, [tell us about your home](/get-matched) and we'll match you with one.
+
+## When isn't a heat pump a good fit?
+
+The typical New Rochelle home was built around 1954 ([Census Bureau](https://data.census.gov/table/ACSDT5Y2023.B25035?g=160XX00US3650617)). In a house that age, ask whether your electrical panel has room for a heat pump before you sign. Sometimes it makes sense to wait, so hold off if one of these sounds like your situation:
+
+- **You're selling soon.** You may not be in the house long enough to get the benefit.
+- **Your budget is very tight.** Rebates won't cover everything, so check the [EmPower+ eligibility page](https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program/EmPower-FAQs) first.
+- **Your electrical panel is maxed out.** An upgrade adds cost and time, so have an installer check it before you sign.
+- **Your house is very leaky.** Seal and insulate first, then size the heat pump to the tighter house.
 
 ## Common questions
 
@@ -68,10 +81,10 @@ A single-family home that removes its old heating system can qualify for $7,000,
 Look up your address on the [state DAC map](https://data.ny.gov/d/2e6c-s6fp). It goes by census tract, and 11 of the city's 16 tracts are on the list.
 
 **Do I need a permit for a heat pump in New Rochelle?**
-Check with the city's [Building Department](https://www.newrochelleny.gov/237/Building-Permits) before work starts. Your installer can tell you who pulls the permits.
+Yes. New Rochelle requires a city building permit for a heat pump installation, and the city inspects the work before it signs off. Your installer should pull the permit through the city's [Building Department](https://www.newrochelleny.gov/237/Building-Permits).
 
 **[Check your rebates](/rebate-calculator)**
 
 We're a free referral service. We connect Westchester homeowners with licensed, vetted installers, who pay us for introductions. You never pay us anything. [Tell us about your home](/get-matched) and we'll match you with an installer.
 
-Last updated: December 2026. Sources: [Con Ed heat pump rebates](https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/save-on-a-central-air-source-heat-pump), [Clean Heat manual](https://visionelements.customerapplication.com/Framework/Ny_statewide/NYS-Clean-Heat-Program-Manual.Pdf), [EmPower+](https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program/EmPower-FAQs), [state DAC map](https://data.ny.gov/d/2e6c-s6fp), [Census Bureau heating data](https://data.census.gov/table/ACSDT5Y2023.B25040?g=160XX00US3650617), [Census Bureau housing age](https://data.census.gov/table/ACSDT5Y2023.B25035?g=160XX00US3650617), [City of New Rochelle Adopt Clean Energy](https://www.newrochelleny.gov/1383/Adopt-Clean-Energy), [New Rochelle Building Permits](https://www.newrochelleny.gov/237/Building-Permits).
+Last updated: December 2026. Sources: [Con Ed heat pump rebates](https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/save-on-a-central-air-source-heat-pump), [Clean Heat manual](https://visionelements.customerapplication.com/Framework/Ny_statewide/NYS-Clean-Heat-Program-Manual.Pdf), [EmPower+](https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program/EmPower-FAQs), [state DAC map](https://data.ny.gov/d/2e6c-s6fp), [Census Bureau heating data](https://data.census.gov/table/ACSDT5Y2023.B25040?g=160XX00US3650617), [Census Bureau housing age](https://data.census.gov/table/ACSDT5Y2023.B25035?g=160XX00US3650617), [City of New Rochelle Adopt Clean Energy](https://www.newrochelleny.gov/1383/Adopt-Clean-Energy), [New Rochelle Building Permits](https://www.newrochelleny.gov/237/Building-Permits), [New Rochelle City Code, chapter 111](https://ecode360.com/6733776), [City of New Rochelle Climate Smart announcement](https://newrochelleny.gov/m/newsflash/home/detail/4099), [NYS Department of Environmental Conservation Climate Smart Communities](https://dec.ny.gov/news/press-releases/2026/9/during-climate-week-dec-announces-29-certified-climate-smart-communities-demonstrating-leadership-in-local-climate-action-and-emissions-reduction), [GreeNR plan](https://newrochelleny.gov/DocumentCenter/View/2054/GreeNR?bidId=).
