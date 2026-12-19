@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import { LeadForm } from '@/components/LeadForm';
+import { DISCLOSURE } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Get matched with a heat pump installer',
@@ -9,22 +10,19 @@ export const metadata: Metadata = {
 export default function GetMatched() {
   return (
     <div className="wrap narrow page-simple">
-      <h1>Get matched with an installer</h1>
+      <h1>Tell us about your home</h1>
       <p className="lede">
-        We&apos;re lining up licensed, vetted heat pump installers across Westchester County now. Matching opens soon, and
-        it&apos;s free for homeowners.
+        A few details about your house help us find an installer who fits it. It takes about two minutes, and it&apos;s
+        free.
       </p>
-      <h2>How it will work</h2>
+      <h2>How it works</h2>
       <ol className="steps">
         <li>You tell us about your home: your town, how you heat it now, and what you want to change.</li>
         <li>We introduce you to an installer enrolled in New York&apos;s Clean Heat program, so they can file your rebate.</li>
         <li>The installer visits, does a heat load calculation, and gives you a quote. You decide.</li>
       </ol>
-      <p>In the meantime, these guides cover what you can qualify for:</p>
-      <ul className="link-list">
-        <li><Link href="/ny/westchester/heat-pumps">Heat pumps in Westchester: rebates, fit and where to start</Link></li>
-        <li><Link href="/ny/westchester/heat-pumps/con-ed-rebates">Con Edison heat pump rebates</Link></li>
-      </ul>
+      <LeadForm />
+      <p className="disclosure">{DISCLOSURE}</p>
     </div>
   );
 }
